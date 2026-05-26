@@ -4,7 +4,12 @@ A personal tracking guide for projects, goals, and progress.
 
 ## Getting Started
 
-Clone the repo and follow the sections below to get up and running.
+```bash
+git clone https://github.com/ricardoxfernandes/RF_TRKKGuIDE.git
+cd RF_TRKKGuIDE
+```
+
+Then follow the sections below to get up and running.
 
 ## Sections
 
